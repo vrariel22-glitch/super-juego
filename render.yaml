@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: neon-brawl-epoch-mmorpg
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
